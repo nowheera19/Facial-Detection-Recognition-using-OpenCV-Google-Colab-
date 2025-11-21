@@ -28,4 +28,4 @@ It uses **Haar Cascade Face Detection** and visualizes recognized faces on input
 
 1️⃣ Clone the Face Recognition Repo  
 ```python
-!git clone https://github.com/virajdas/ColabFaceRecognition-OpenCV/
+!git clone https://github.com/nowheera19/ColabFaceRecognition-OpenCV/
